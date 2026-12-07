@@ -70,12 +70,23 @@ zero frames lost (experiment 06).
 
 ## How the pieces evolved
 
-| Folder | Era | What it added |
-|---|---|---|
-| `pomme-rig/` | Generation 1 (Lucky Bon Bon) | The basic rig (`render_rig.py`: breathing, blink, sway), the dance choreography proof (`render_dance.py`), and its generalisation to per-shot sequences for a full song (`render_seq.py`) |
-| `living-scene/` | Generation 2 | Animating one whole illustration as a *place*: asset building + keying (`build_assets.py`), layer prep (`prep_layers.py`), and the seamless-loop scene renderer (`render_scene.py`) — river sparkle, cloud drift, grass waves, petals |
-| `override/` | Generation 3 | Production hardening: the plate builder (`build_plates.py`, `build_plates_full.py`), the proof animator (`animate_scenes.py`), the full-song animator with multi-figure hair zones and panel-strip micro-scenes (`animate_full.py`), and the render supervisor |
-| `timing-helpers/` | Support | `parse_midi.py` — mora grids from an author's vocal MIDI; `build_lrc.py` — timed LRC generation for the typography engine |
+- **`pomme-rig/` — Generation 1 (Lucky Bon Bon)**
+  - The basic rig (`render_rig.py`: breathing, blink, sway), the dance
+    choreography proof (`render_dance.py`), and its generalisation to
+    per-shot sequences for a full song (`render_seq.py`)
+- **`living-scene/` — Generation 2**
+  - Animating one whole illustration as a *place*: asset building + keying
+    (`build_assets.py`), layer prep (`prep_layers.py`), and the
+    seamless-loop scene renderer (`render_scene.py`) — river sparkle, cloud
+    drift, grass waves, petals
+- **`override/` — Generation 3**
+  - Production hardening: the plate builder (`build_plates.py`,
+    `build_plates_full.py`), the proof animator (`animate_scenes.py`), the
+    full-song animator with multi-figure hair zones and panel-strip
+    micro-scenes (`animate_full.py`), and the render supervisor
+- **`timing-helpers/` — Support**
+  - `parse_midi.py` — mora grids from an author's vocal MIDI; `build_lrc.py`
+    — timed LRC generation for the typography engine
 
 ## Usage pattern
 

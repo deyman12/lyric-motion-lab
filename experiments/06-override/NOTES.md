@@ -64,20 +64,30 @@ lesson.)
 
 ### Section → image mapping
 
-| Song time | Segment | Image | Why |
-|---|---|---|---|
-| 0.00–12.94 | Intro | loose hair close-up | Dreamy, calm — a soft title-card opener |
-| 12.94–31.28 | Verse 1 | grimacing wink | The verse's defiant, exasperated attitude |
-| 31.28–40.29 | Pre-Chorus 1 | chibi bunny-maid (annoyed) | For the "dark rogue society vs BRIGHT future" lines and the shouted 「うるせえよ」 |
-| 40.29–44.94 | Build | manic laugh | "Crazier than you imagined" gets the craziest grin |
-| 44.94–59.94 | **Chorus 1** | cheek-pinch → cooking → blush | **The approved proof, verbatim** |
-| 60.15–68.38 | Break | chef + baguette | Playful palate cleanser; food pair with "cooking", non-adjacent |
-| 68.38–89.41 | Verse 2 + PC2 | outfit strip ×4 panels | One panel per line pair — a costume change per snarky line |
-| 89.41–98.82 | Chorus 2a | flustered pink | The rejection-anxiety peak |
-| 98.82–108.60 | Chorus 2b | costume strip ×4 panels | Rapid-fire micro-scenes for the name-checking passage |
-| 108.60–117.82 | Bridge | bunny waitress (full body) | Calmest image, slowest camera in the film |
-| 117.82–126.91 | Final chorus | trio with ice cream | The most joyful, open image for the final entrance |
-| 126.91–138.50 | Finale | manic laugh (reprise) | Bookend for the mocking 「哀れ、あはれ」 ending; credits roll over her |
+- **0.00–12.94 — Intro** · loose hair close-up
+  - Dreamy, calm — a soft title-card opener
+- **12.94–31.28 — Verse 1** · grimacing wink
+  - The verse's defiant, exasperated attitude
+- **31.28–40.29 — Pre-Chorus 1** · chibi bunny-maid (annoyed)
+  - For the "dark rogue society vs BRIGHT future" lines and the shouted 「うるせえよ」
+- **40.29–44.94 — Build** · manic laugh
+  - "Crazier than you imagined" gets the craziest grin
+- **44.94–59.94 — Chorus 1** · cheek-pinch → cooking → blush
+  - **The approved proof, verbatim**
+- **60.15–68.38 — Break** · chef + baguette
+  - Playful palate cleanser; food pair with "cooking", non-adjacent
+- **68.38–89.41 — Verse 2 + PC2** · outfit strip ×4 panels
+  - One panel per line pair — a costume change per snarky line
+- **89.41–98.82 — Chorus 2a** · flustered pink
+  - The rejection-anxiety peak
+- **98.82–108.60 — Chorus 2b** · costume strip ×4 panels
+  - Rapid-fire micro-scenes for the name-checking passage
+- **108.60–117.82 — Bridge** · bunny waitress (full body)
+  - Calmest image, slowest camera in the film
+- **117.82–126.91 — Final chorus** · trio with ice cream
+  - The most joyful, open image for the final entrance
+- **126.91–138.50 — Finale** · manic laugh (reprise)
+  - Bookend for the mocking 「哀れ、あはれ」 ending; credits roll over her
 
 Rules honoured: every image used at least once; no image repeats in
 adjacent segments.

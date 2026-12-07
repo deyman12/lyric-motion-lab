@@ -83,12 +83,15 @@ Every full production in this lab runs the same five stages:
 
 ## Repository tour
 
-| Path | What it is |
-|---|---|
-| [`animator/`](animator/) | The 2.5D animator source code — the only real "engine" we wrote ourselves. Start with its README. |
-| [`experiments/`](experiments/) | One folder per experiment, each with a `NOTES.md`: goal, inputs, method, result, what we learned. Read in order for the full story. |
-| [`samples/`](samples/) | Where sample clips live — attached to GitHub Releases, not stored in git (see its README). |
-| [`CREDITS.md`](CREDITS.md) | Every external project, tool, song, and artist this lab stands on. |
+- **[`animator/`](animator/)** — The 2.5D animator source code — the only
+  real "engine" we wrote ourselves. Start with its README.
+- **[`experiments/`](experiments/)** — One folder per experiment, each with
+  a `NOTES.md`: goal, inputs, method, result, what we learned. Read in order
+  for the full story.
+- **[`samples/`](samples/)** — Where sample clips live — attached to GitHub
+  Releases, not stored in git (see its README).
+- **[`CREDITS.md`](CREDITS.md)** — Every external project, tool, song, and
+  artist this lab stands on.
 
 ## Requirements
 
@@ -117,15 +120,51 @@ Every full production in this lab runs the same five stages:
 
 ## Experiment index
 
-| # | Name | Song | What was tried | Outcome |
-|---|---|---|---|---|
-| 00 | [Warm-ups](experiments/00-warmups/NOTES.md) | Nick Jonas — "Introducing Me"; PIXY — "Legacy" | VS Code kinetic lyric videos on a WebGL engine; a custom "Midnight Slate" theme; Lytune variant trials | Completed; established the proof-first workflow and the "frame must feel full and alive" bar |
-| 01 | [Lucky Bon Bon pilot](experiments/01-lucky-bon-bon-pilot/NOTES.md) | Chopil — "Lucky Bon Bon" feat. Hatsune Miku | 30 s pilot on the vocaloid pipeline; original character Pomme as pose-swapped sprites; MMS forced alignment | Delivered (30.000 s, 900 frames, + native vertical). Poses read as stiff — the problem that drove everything after |
-| 02 | [Pomme comes alive](experiments/02-pomme-comes-alive/NOTES.md) | (same) | See-through layer decomposition → hand-rolled 2.5D rig (5 s test) → 15 s dance choreography; Animate-X pose-driven test | Rig route works and dances on the beat. **Animate-X failed at its DWPose front-end on chibi proportions (detector 0.005 vs 0.3 threshold) — zero frames produced; route closed with evidence** |
-| 03 | [Lucky Bon Bon full MV](experiments/03-lucky-bon-bon-full-mv/NOTES.md) | Chopil — "Lucky Bon Bon" | Full 203 s MV: 64 shots, dancing Pomme throughout, chunked local render after two Colab sessions were reclaimed mid-job | Delivered and verified (6,090 frames). Director's verdict: good film, but an ever-present character becomes *annoying* |
-| 04 | [School remake](experiments/04-school-remake/NOTES.md) | (same) | No character; 10 generated Japanese-school daylight backgrounds; camera/light animation in-engine | 30 s proof delivered, then **killed by the director**: generated backgrounds missed his taste, and still images forced to "sync" felt wrong. Dead end — documented |
-| 05 | [Living Scene](experiments/05-living-scene/NOTES.md) | (same) | One animated 2D scene (a girl *inside* a riverside painting), 2.5D layers, seamless 15 s loop, wind coupled to the downbeat grid | Proof delivered; the decoupling principle proved out. Project then pivoted to a new song with owner-supplied art |
-| 06 | [Override](experiments/06-override/NOTES.md) | Yoshida Yasei — "Override" (Kasane Teto SV) | Owner-supplied Pixiv illustrations as animated plates; timing from the author's vocal MIDI (204 BPM); crimson JIZURA typography | 15 s proof approved "perfect" → **full 138.5 s MV delivered and verified (4,155 frames)** with 13 illustrations |
+- **00 — [Warm-ups](experiments/00-warmups/NOTES.md)**
+  - Song: Nick Jonas — "Introducing Me"; PIXY — "Legacy"
+  - What was tried: VS Code kinetic lyric videos on a WebGL engine; a custom
+    "Midnight Slate" theme; Lytune variant trials
+  - Outcome: Completed; established the proof-first workflow and the "frame
+    must feel full and alive" bar
+- **01 — [Lucky Bon Bon pilot](experiments/01-lucky-bon-bon-pilot/NOTES.md)**
+  - Song: Chopil — "Lucky Bon Bon" feat. Hatsune Miku
+  - What was tried: 30 s pilot on the vocaloid pipeline; original character
+    Pomme as pose-swapped sprites; MMS forced alignment
+  - Outcome: Delivered (30.000 s, 900 frames, + native vertical). Poses read
+    as stiff — the problem that drove everything after
+- **02 — [Pomme comes alive](experiments/02-pomme-comes-alive/NOTES.md)**
+  - Song: (same)
+  - What was tried: See-through layer decomposition → hand-rolled 2.5D rig
+    (5 s test) → 15 s dance choreography; Animate-X pose-driven test
+  - Outcome: Rig route works and dances on the beat. **Animate-X failed at
+    its DWPose front-end on chibi proportions (detector 0.005 vs 0.3
+    threshold) — zero frames produced; route closed with evidence**
+- **03 — [Lucky Bon Bon full MV](experiments/03-lucky-bon-bon-full-mv/NOTES.md)**
+  - Song: Chopil — "Lucky Bon Bon"
+  - What was tried: Full 203 s MV: 64 shots, dancing Pomme throughout,
+    chunked local render after two Colab sessions were reclaimed mid-job
+  - Outcome: Delivered and verified (6,090 frames). Director's verdict: good
+    film, but an ever-present character becomes *annoying*
+- **04 — [School remake](experiments/04-school-remake/NOTES.md)**
+  - Song: (same)
+  - What was tried: No character; 10 generated Japanese-school daylight
+    backgrounds; camera/light animation in-engine
+  - Outcome: 30 s proof delivered, then **killed by the director**: generated
+    backgrounds missed his taste, and still images forced to "sync" felt
+    wrong. Dead end — documented
+- **05 — [Living Scene](experiments/05-living-scene/NOTES.md)**
+  - Song: (same)
+  - What was tried: One animated 2D scene (a girl *inside* a riverside
+    painting), 2.5D layers, seamless 15 s loop, wind coupled to the downbeat
+    grid
+  - Outcome: Proof delivered; the decoupling principle proved out. Project
+    then pivoted to a new song with owner-supplied art
+- **06 — [Override](experiments/06-override/NOTES.md)**
+  - Song: Yoshida Yasei — "Override" (Kasane Teto SV)
+  - What was tried: Owner-supplied Pixiv illustrations as animated plates;
+    timing from the author's vocal MIDI (204 BPM); crimson JIZURA typography
+  - Outcome: 15 s proof approved "perfect" → **full 138.5 s MV delivered and
+    verified (4,155 frames)** with 13 illustrations
 
 ## Key lessons
 
